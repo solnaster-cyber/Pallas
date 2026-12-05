@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: ./docs
+
+website:
+  title: "Pallas Cat"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Главная
+      - about.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
